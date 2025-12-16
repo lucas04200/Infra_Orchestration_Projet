@@ -1,0 +1,7 @@
+- name: Deploy full data stack
+  hosts: local
+  become: yes
+  roles:
+    - ingestion
+    - hadoop
+    - monitoring
